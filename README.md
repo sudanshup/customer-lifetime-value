@@ -14,9 +14,6 @@ analysis — visualised in an interactive Power BI dashboard.
 
 ![Power BI Dashboard](outputs/powerbi.png)
 
-> **[View Interactive Dashboard →](https://app.powerbi.com/YOUR-LINK-HERE)**\
-> _(Replace with your published Power BI Service link)_
-
 ---
 
 ## Key Results
