@@ -1,0 +1,18 @@
+# ── Core Data Processing ──────────────────────────────────────────────────────
+pandas>=2.0.0          # DataFrame manipulation — used in every phase
+numpy>=1.24.0          # Numerical operations — used in every phase
+openpyxl>=3.1.0        # Reading .xlsx Excel files (the UCI dataset is an Excel file)
+
+# ── Visualization ─────────────────────────────────────────────────────────────
+matplotlib>=3.7.0      # Static charts and EDA plots
+seaborn>=0.12.0        # Cohort heatmap and statistical visualizations
+
+# ── CLV Modeling (replaces catboost) ──────────────────────────────────────────
+lifetimes>=0.11.3      # BG/NBD (BetaGeoFitter) + Gamma-Gamma (GammaGammaFitter)
+
+# ── Machine Learning Utilities ────────────────────────────────────────────────
+scikit-learn>=1.3.0    # K-Means clustering for RFM segment validation
+
+# ── Jupyter Notebook Environment ──────────────────────────────────────────────
+jupyter>=1.0.0         # Notebook server
+nbformat>=5.7.0        # Notebook file format support
